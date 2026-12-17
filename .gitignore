@@ -14,4 +14,3 @@ yarn-error.log
 /public
 !/public/barcode-images
 !/public/import_demo_files
-config.bat
